@@ -1,0 +1,40 @@
+package inheritance;
+
+
+
+class A{
+	
+	int a;
+	void display() {
+		System.out.println(a);
+	}
+}
+
+
+class B extends A {
+	int b;
+	void show() {
+		System.out.println(b);
+	}
+	
+}
+
+
+
+
+public class SingleInheritance {
+
+	public static void main(String[] args) {
+		
+		
+			B obj = new B();
+			  obj.a=10;
+			  obj.display();
+			  obj.b=20;
+			  obj.show();
+			
+		
+	}
+}
+
+

@@ -1,0 +1,39 @@
+package inheritance;
+
+class Parent {
+	
+	void  display(int a){
+		System.out.println(a);
+	}
+}
+
+
+class Child1  extends Parent {
+	void show(int b) {
+		System.out.println(b);
+	}
+}
+
+
+	class Child2  extends Parent {
+		void print(int c) {
+			System.out.println(c);
+		}
+	}
+
+
+
+
+
+
+public class HierarchyInheritance {
+public static void main(String[] args) {
+	Child1 c = new Child1();
+		 c.display(0);
+		 c.show(0);
+		 
+	Child2 c2 = new  Child2();
+			c2.display(0);
+			c2.print(0);
+}
+}
